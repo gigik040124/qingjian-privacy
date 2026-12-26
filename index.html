@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>青简隐私政策 · Qingjian Privacy Policy</title>
+<style>
+  :root { color-scheme: light dark; --fg: #1f2a24; --muted: #5b6b62; --line: #d8e0db; --bg: #fbfcfb; }
+  @media (prefers-color-scheme: dark) { :root { --fg: #e6ece8; --muted: #a3b2a9; --line: #34403a; --bg: #161b18; } }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.7 system-ui, -apple-system, "Segoe UI", "Microsoft YaHei", sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.6em; margin: 0 0 4px; }
+  h2 { font-size: 1.15em; margin: 32px 0 8px; padding-top: 8px; border-top: 1px solid var(--line); }
+  .meta, .note { color: var(--muted); font-size: .92em; }
+  table { border-collapse: collapse; width: 100%; font-size: .94em; }
+  th, td { border: 1px solid var(--line); padding: 6px 8px; text-align: left; vertical-align: top; }
+  nav a { margin-right: 12px; }
+</style>
+</head>
+<body>
+<main>
+<nav><a href="#zh">中文</a><a href="#en">English</a></nav>
+
+<section id="zh" lang="zh-CN">
+<h1>青简 · 网申一键填写助手 隐私政策</h1>
+<p class="meta">版本 2 · 更新日期：2026-12-26 · 适用于浏览器扩展商店版</p>
+
+<h2>1. 我们是谁，怎么联系</h2>
+<p>青简是一个浏览器扩展，用你自己存好的资料帮你填写求职申请表。开发者：gigi。联系邮箱：<a href="mailto:gigik040124@gmail.com">gigik040124@gmail.com</a>。</p>
+
+<h2>2. 存在你电脑上的东西</h2>
+<p>以下内容只存在这台电脑这个浏览器的扩展存储里，青简收不到：你的资料；答案记忆（题目、你的答案、网站域名、日期）；AI 认过的问法（只有问法和资料项名）；设置；你填的 AI key（单独存放，见第 4 节）；投递队列（岗位网址、进度，最近 100 个岗位的答案清单和截图）；你上传给投递队列用的简历文件；你自己打开时才记的诊断（资料值一律打码）。导出文件里只有资料、答案记忆、AI 认过的问法和设置，没有 AI key、简历、队列记录和截图。</p>
+
+<h2>3. 每种用法，资料到哪、按谁的条款</h2>
+<p>青简<strong>没有自己的服务器</strong>。AI 是可选的，装好时是关着的。你在设置里选「API 模式」、填上你自己的 key 以后，扩展用你的 key 从你的浏览器<strong>直接</strong>连你选的厂商：</p>
+<table>
+<tr><th>你选的</th><th>资料到哪</th><th>按谁的条款</th></tr>
+<tr><td>Anthropic</td><td>Anthropic（api.anthropic.com）</td><td>Anthropic 的 API 条款：没有你明确同意不用于训练，对话内容默认不保留（少数型号保留 30 天，青简的列表里没有）</td></tr>
+<tr><td>OpenAI</td><td>OpenAI（api.openai.com）</td><td>OpenAI 的 API 条款：默认不用于训练；防滥用日志最多保留 30 天（法律要求等情况除外）</td></tr>
+<tr><td>Google Gemini</td><td>Google（generativelanguage.googleapis.com）</td><td>Gemini API 条款：免费层的内容会被 Google 用来改进产品，可能有人工查看，Google 要求不要往免费层提交个人信息，请用付费层的 key；付费层不用于改进产品，为查违规保留 55 天。满 18 岁才能用</td></tr>
+<tr><td>兼容 OpenAI 格式的地址（「高级」）</td><td>你自己填的地址</td><td>那一家的条款；国内厂商的服务器在中国大陆</td></tr>
+</table>
+<p>第一次选每一家（或每个自填地址）时，扩展会弹出提示，写明发什么、发给谁；你勾「我知道了」再点确定才生效。你随时可以改成「不用 AI」或清除 key，之后什么都不再发。各家的说法 2026-12-26 在官网核对过，以它们的现行条款为准。</p>
+<p>发送的内容：AI 认题时，规则认不出的题的题目、题型、页面上的选项，可以用来作答的非私密资料项和教育、工作经历摘要，「AI 认题时参考答案记忆」开着（默认）时还有和这些题相关的几条答案记忆（题目和你的答案，最多约 30 条），当前年月；AI 纠错时，网页标题、刚填上的题和值（私密项、敏感项打码）、打过码的资料。厂商只回 JSON 数据，AI 改过的答案一律标黄请你核对。</p>
+<p class="note">账号模式（用你电脑上已登录的 Claude Code / Codex，需要另装本机小助手）商店版暂不开放；开放时本政策会更新。</p>
+
+<h2>4. 永远不发的东西，和你的 key</h2>
+<p><strong>永远不发给任何 AI：</strong>身份证号、护照号、出生日期、邮箱、电话、微信、地址、邮编、紧急联系人姓名和电话、户口、在中国工作的权利、年龄段；由答案记忆直接填上的题；答案里有私密项或敏感项内容的答案记忆（其余的记忆只在开着「AI 认题时参考答案记忆」时、和题目相关的才发，可在设置里关掉）；工作授权的答案；签名、声明、验证码等题；页面原有、青简没改的内容；简历文件、队列记录和截图。</p>
+<p><strong>敏感项默认不发：</strong>性别、代词、种族、族裔、民族、退伍军人身份、残障、政治面貌、犯罪记录。设置里「敏感项不发给 AI」默认开着，只有你自己关掉才发。</p>
+<p><strong>你的 key：</strong>存在本机扩展存储里单独的位置，只有扩展后台读；不进导出、不同步、不传进网页；发请求时放在请求头里，只发给它所属的厂商。本机是明文，建议给青简单独建 key 并在厂商后台设花费上限。AI 费用由厂商直接向你收取。</p>
+
+<h2>5. 我们收集什么</h2>
+<p>青简的开发者收不到你的任何数据：没有账号、没有统计、没有错误上报、没有广告追踪。商店页面的数据披露里列出的类别，是扩展为了填表在你电脑上处理的内容（第 2 节）和你打开 AI 后发给你所选厂商的内容（第 3 节）：商店要求只在本机处理的也要列出来。</p>
+
+<h2>6. 第三方</h2>
+<p>只有你自己选的 AI 厂商（第 3 节）。青简不和任何其他第三方分享数据。</p>
+
+<h2>7. 数据出境</h2>
+<p>你打开 AI 后，发出的内容会到你选的厂商的服务器所在地（例如美国，或者中国大陆的厂商）。发送前会先提示你、由你确认（第 3 节）。</p>
+
+<h2>8. 你的权利</h2>
+<p>查看：设置页能看到存着的一切。导出：设置页「导入导出」。删除：在设置页删除答案记忆、清除 key、删除简历；卸载扩展会删掉它在这个浏览器里存的全部内容。已经发给 AI 厂商的内容，按那一家的条款保存和删除，请向那一家申请。青简没有你的数据，所以不需要向青简申请。</p>
+
+<h2>9. 不卖数据、不做广告</h2>
+<p>青简不出售、不出租任何数据，不做广告，不把数据用于填写申请表以外的用途，不用于判断信用或贷款。</p>
+
+<h2>10. 未成年人</h2>
+<p>青简面向年满 18 岁的求职者，不面向未成年人。</p>
+
+<h2>11. 有限使用</h2>
+<p>青简对用户数据的使用和转移遵守 Chrome 应用店用户数据政策，包括有限使用要求。</p>
+
+<h2>12. 版本和更新</h2>
+<p>本政策变化时更新本页，写明版本和日期；重大变化会写在扩展的更新说明里。版本 2：商店版第一版（API 模式）。</p>
+</section>
+
+<section id="en" lang="en">
+<h1>Qingjian — Job Application Autofill: Privacy Policy</h1>
+<p class="meta">Version 2 · Last updated: 2026-12-26 · Applies to the store edition of the browser extension</p>
+
+<h2>1. Who we are</h2>
+<p>Qingjian is a browser extension that fills in job application forms from a profile you keep in your own browser. Developer: gigi. Contact: <a href="mailto:gigik040124@gmail.com">gigik040124@gmail.com</a>.</p>
+
+<h2>2. What stays on your computer</h2>
+<p>Stored only in this browser's extension storage, never received by us: your profile; saved answers (question, your answer, site domain, date); question wordings the AI recognized (wording and profile entry name only); settings; your AI keys (kept separately, see section 4); the application queue (job links, progress, and for the latest 100 jobs the list of answers and screenshots); résumé files you upload for the queue; diagnostics, only if you turn them on (profile values masked). Exports contain the profile, saved answers, recognized wordings and settings only — never AI keys, résumés, queue records or screenshots.</p>
+
+<h2>3. Where your data goes, under whose terms</h2>
+<p>Qingjian has <strong>no server</strong>. AI is optional and off after installing. If you choose "API mode" and enter your own key, the extension sends requests <strong>directly</strong> from your browser to the provider you chose, under that provider's terms: Anthropic (api.anthropic.com; API data is not used for training without your express permission, and conversation content is not retained by default, except for a few models that Qingjian does not list, which keep it for 30 days), OpenAI (api.openai.com; API data is not used for training by default; abuse monitoring logs are kept for up to 30 days unless the law or protection from harm requires longer), Google Gemini (generativelanguage.googleapis.com; free-tier content is used to improve Google's products and may be read by human reviewers, and Google asks you not to submit personal information there, so please use a paid key; paid-tier content is not used to improve products and is kept for 55 days to detect violations; you must be 18 or older), or an OpenAI-compatible address you enter under "Advanced" (that provider's terms; providers in mainland China store data there).</p>
+<p>The first time you choose each provider (or each address you enter), the extension shows a notice saying what is sent and to whom; the choice takes effect only after you tick 「我知道了」 (I understand) and confirm. You can switch to "No AI" or clear the key at any time, and nothing more is sent. The providers' statements above were checked on their websites on 2026-12-26; their current terms apply.</p>
+<p>What is sent: for question mapping, the questions the rules could not recognize (text, type, options on the page), the non-private profile entries that could answer them, a summary of education and work history, while the setting "use the answer memory when the AI matches questions" is on (default) a few saved answers related to those questions (question and your answer, about 30 at most), and the current month; for answer checking, the page title, the questions just filled with their values (private and sensitive values masked) and the masked profile. Providers return JSON data only; every answer the AI changed is marked for your review.</p>
+<p class="note">Account mode (using Claude Code / Codex signed in on your computer through a separate local helper) is not available in the store edition yet; this policy will be updated when it is.</p>
+
+<h2>4. What is never sent, and your keys</h2>
+<p><strong>Never sent to any AI:</strong> ID and passport numbers, birth date, email, phone, WeChat, address, postal code, emergency contact name and phone, hukou, right to work in China, age group; questions filled from saved answers; saved answers holding private or sensitive items (other saved answers go only while "use the answer memory when the AI matches questions" is on, and only those related to the questions; it can be turned off in settings); work authorization answers; signature, declaration and captcha questions; values already on the page that Qingjian did not change; résumés, queue records and screenshots.</p>
+<p><strong>Sensitive items, not sent by default:</strong> gender, pronouns, race, Hispanic/Latino ethnicity, ethnic group, veteran status, disability, political status, criminal record. "Don't send sensitive items to AI" is on by default; they are sent only if you turn it off.</p>
+<p><strong>Your keys</strong> are kept in a separate place in this browser's extension storage, read only by the extension's background; never exported, synced or passed to web pages; sent only in the request header to the provider they belong to. They are stored unencrypted on your computer, so we recommend a separate key for Qingjian with a spending limit set at the provider. AI charges are billed by the provider directly to you.</p>
+
+<h2>5. What we collect</h2>
+<p>The developer of Qingjian receives none of your data: no accounts, no analytics, no crash reporting, no ad tracking. The data types declared on the store page are what the extension handles on your computer to fill in forms (section 2) and what goes to the AI provider you choose (section 3); the stores ask for local handling to be declared as well.</p>
+
+<h2>6. Third parties</h2>
+<p>Only the AI provider you choose (section 3). We share no data with anyone else.</p>
+
+<h2>7. International transfers</h2>
+<p>With AI turned on, the content sent goes to the servers of the provider you chose (for example in the United States, or in mainland China). You are told and asked to confirm before anything is sent (section 3).</p>
+
+<h2>8. Your rights</h2>
+<p>View everything in the settings page; export it under 「导入导出」 (Import / Export); delete saved answers, keys and résumés there; uninstalling the extension removes everything it stored in this browser. Content already sent to an AI provider is kept and deleted under that provider's terms — contact the provider. We hold none of your data.</p>
+
+<h2>9. No sale, no ads</h2>
+<p>We do not sell or rent any data, show ads, use data for anything other than filling in applications, or use it to determine creditworthiness or for lending.</p>
+
+<h2>10. Children</h2>
+<p>Qingjian is meant for job seekers aged 18 or older and is not directed to children.</p>
+
+<h2>11. Limited Use</h2>
+<p>The use and transfer of user data by Qingjian adheres to the Chrome Web Store User Data Policy, including the Limited Use requirements.</p>
+
+<h2>12. Changes</h2>
+<p>When this policy changes we update this page with the version and date; major changes are also noted in the extension's release notes. Version 2: first store edition (API mode).</p>
+</section>
+</main>
+</body>
+</html>
